@@ -1,0 +1,4 @@
+Model,Threshold,Accuracy,Precision,Recall,F1,ROC_AUC
+Logistic Regression,0.5,0.7299,0.495,0.7941,0.6099,0.8344
+Random Forest,0.5,0.7719,0.5531,0.738,0.6323,0.8328
+PyTorch Neural Network,0.5,0.7321,0.4975,0.7914,0.6109,0.8292
